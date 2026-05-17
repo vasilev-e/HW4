@@ -38,51 +38,51 @@ public class Main {
                 if (age >= 18 && age < 24) {
                     System.out.println("Если возраст человека равен " + age + ", то ему нужно ходить в университет");
                 } else {
-                    if (age >= 24)
+                    if (age >= 24) {
                         System.out.println("Если возраст человека равен " + age + ", то ему нужно ходить на работу");
+                    }
                 }
             }
-        }
 //Задача 5
-        age = 17;
-        if (age < 5) {
-            System.out.println("Если возраст ребенка равен " + age + ", то ему нельзя кататься на аттракционе");
-        } else {
-            if (age >= 5 && age <= 14) {
-                System.out.println("Если возраст ребенка равен " + age + ", то ему можно кататься на аттракционе в сопровождении");
+            age = 17;
+            if (age < 5) {
+                System.out.println("Если возраст ребенка равен " + age + ", то ему нельзя кататься на аттракционе");
             } else {
-                if (age > 14) {
-                    System.out.println("Если возраст ребенка равен " + age + ", то ему можно кататься без сопровождения взрослого");
+                if (age >= 5 && age <= 14) {
+                    System.out.println("Если возраст ребенка равен " + age + ", то ему можно кататься на аттракционе в сопровождении");
+                } else {
+                    if (age > 14) {
+                        System.out.println("Если возраст ребенка равен " + age + ", то ему можно кататься без сопровождения взрослого");
+                    }
                 }
             }
-        }
 
 //Задача 6
-        int passengers = 102;
-        int carCapacity = 102;
-        int seatsTotal = 60;
-        if (passengers < seatsTotal) {
-            System.out.println("В вагоне свободно " + (seatsTotal - passengers) + " сидячих мест)");
-        } else if (passengers >= seatsTotal && passengers < carCapacity) {
-            System.out.println("В вагоне свободно " + (carCapacity - passengers) + " стоячих мест");
-        } else {
-            System.out.println("В вагоне мест нет");
+            int passengers = 102;
+            int carCapacity = 102;
+            int seatsTotal = 60;
+            if (passengers < seatsTotal) {
+                System.out.println("В вагоне свободно " + (seatsTotal - passengers) + " сидячих мест)");
+            } else if (passengers >= seatsTotal && passengers < carCapacity) {
+                System.out.println("В вагоне свободно " + (carCapacity - passengers) + " стоячих мест");
+            } else {
+                System.out.println("В вагоне мест нет");
 
-        }
+            }
 
 //Задача 7
-        int one = 5;
-        int two = 2;
-        int three = 3;
-        if (one > two && one > three) {
-            System.out.println("one самое большое число");
-        } else if (two > one && two > three) {
-            System.out.println("two самое большое число");
-        } else if (three > one && three > two) {
-            System.out.println("three самое большое число");
-        } else {
-            System.out.println("Нельзя обозначить одно самое большое число");
-        }
+            int one = 5;
+            int two = 2;
+            int three = 3;
+            if (one > two && one > three) {
+                System.out.println("one самое большое число");
+            } else if (two > one && two > three) {
+                System.out.println("two самое большое число");
+            } else if (three > one && three > two) {
+                System.out.println("three самое большое число");
+            } else {
+                System.out.println("Нельзя обозначить одно самое большое число");
+            }
         }
     }
-
+}
